@@ -47,3 +47,9 @@ If the target method is different from what you expect (here demonstrated by a S
 ```
 
 You may use any method of validating the method IL that you deem appropriate, subject to a simple code review.
+
+## Getting / Hashing IL Bytes
+
+
+
+
