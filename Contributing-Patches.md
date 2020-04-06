@@ -17,7 +17,7 @@ The PR will be given opinions and reviewed, and will be subject of early approva
 
 Create the PR as early as possible to reduce the amount of work you need to do by getting reviews as often as possible.
 
-# Harmony
+# Using Harmony
 
 If you are patching a method with harmony, you should have the patch determine it's applicability.
 
